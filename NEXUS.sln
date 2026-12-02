@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NEXUS.Logic", "NEXUS.Logic\NEXUS.Logic.csproj", "{9582E18D-E992-43C1-8856-C4B9A12799F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NEXUS", "NEXUS\NEXUS.csproj", "{BA2F3195-18CF-4428-9036-244B6EBD030E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NEXUS.SelfTests", "NEXUS.SelfTests\NEXUS.SelfTests.csproj", "{6CD58DB4-6405-457E-84DE-228E4E098BA4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9582E18D-E992-43C1-8856-C4B9A12799F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9582E18D-E992-43C1-8856-C4B9A12799F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9582E18D-E992-43C1-8856-C4B9A12799F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9582E18D-E992-43C1-8856-C4B9A12799F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA2F3195-18CF-4428-9036-244B6EBD030E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA2F3195-18CF-4428-9036-244B6EBD030E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA2F3195-18CF-4428-9036-244B6EBD030E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA2F3195-18CF-4428-9036-244B6EBD030E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6CD58DB4-6405-457E-84DE-228E4E098BA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CD58DB4-6405-457E-84DE-228E4E098BA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CD58DB4-6405-457E-84DE-228E4E098BA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CD58DB4-6405-457E-84DE-228E4E098BA4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

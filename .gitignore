@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+Thumbs.db
+NEXUS_App/
+*.exe
+*.dll
+*.pdb
+.env
+.env.*
+!.env.example
+secrets.json

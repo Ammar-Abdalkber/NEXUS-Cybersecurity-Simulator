@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>NEXUS</RootNamespace>
+    <AssemblyName>NEXUS</AssemblyName>
+    <ApplicationIcon>Assets\icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenTK" Version="4.8.2" />
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <ProjectReference Include="..\NEXUS.Logic\NEXUS.Logic.csproj" />
+  </ItemGroup>
+
+  <!-- Shaders are embedded so they can never go missing next to the exe. -->
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\Shaders\*.vert;Assets\Shaders\*.frag">
+      <LogicalName>Shaders.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <!-- 64x64 RGBA window icon (raw bytes), read by Program.cs -->
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\icon64.rgba">
+      <LogicalName>Icon.rgba</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
